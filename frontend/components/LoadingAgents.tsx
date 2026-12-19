@@ -1,0 +1,9 @@
+export default function LoadingAgents() {
+  return (
+    <div className="p-10 space-y-2">
+      🤖 Repo Analyzer Agent running...  
+      ✍️ Storytelling Agent running...  
+      📊 ATS Scoring Agent running...
+    </div>
+  );
+}
